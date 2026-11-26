@@ -1,0 +1,209 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f3f6;
+}
+
+header {
+    background: #2874f0;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px 5%;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: #ffe500;
+}
+
+header input {
+    width: 40%;
+    padding: 12px;
+    border: none;
+    border-radius: 3px;
+    outline: none;
+}
+
+.login {
+    padding: 9px 30px;
+    background: white;
+    color: #2874f0;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-item {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.categories {
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.categories div {
+    text-align: center;
+    cursor: pointer;
+}
+
+.categories img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.categories p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.banner {
+    margin: 15px;
+    padding: 55px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(120deg, #2874f0, #172b75);
+    border-radius: 5px;
+}
+
+.banner h1 {
+    font-size: 40px;
+}
+
+.banner h2 {
+    color: #ffe500;
+    margin: 15px;
+    font-size: 30px;
+}
+
+.banner p {
+    margin-bottom: 20px;
+}
+
+.banner button {
+    background: #ffe500;
+    padding: 12px 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.product-section {
+    background: white;
+    margin: 15px;
+    padding: 25px;
+}
+
+.product-section h2 {
+    margin-bottom: 25px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product {
+    border: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #ccc;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product h3 {
+    margin: 15px 0;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.offer {
+    color: green;
+    margin: 8px;
+}
+
+.product button {
+    background: #ff9f00;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin: 5px 2px;
+    border-radius: 3px;
+}
+
+.product .buy {
+    background: #fb641b;
+}
+
+footer {
+    background: #172337;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media(max-width: 800px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    header input {
+        width: 100%;
+        order: 2;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 450px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .banner h1 {
+        font-size: 28px;
+    }
+}
